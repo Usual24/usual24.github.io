@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Usual24, AI·백엔드 개발자</title>
+<meta name="description" content="Discord 보안 봇 시큐봇, 봇 호스팅, SicuWave API, 한국어 유해 문장 분류 모델 Tsunami V1을 만드는 Usual24의 포트폴리오.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d1716">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="Usual24, AI·백엔드 개발자">
+<meta property="og:description" content="Discord 보안 봇 시큐봇, 봇 호스팅, SicuWave API, 한국어 유해 문장 분류 모델 Tsunami V1을 만드는 Usual24의 포트폴리오.">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--cyan:#73ded6;--on:#06100f;--paper:#0d1716;--hero:#132321;--panel:#142523;--ink:#e7f2f0;--line:#334643;--muted:#9bb0ac;--red:#f0434d;--sans:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:4rem}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.8;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+::selection{background:var(--cyan);color:var(--on)}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--cyan);text-decoration-thickness:.22em;text-underline-offset:.12em;transition:background-color .15s}
+a:hover{background:var(--cyan);color:var(--on);text-decoration-color:transparent}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;height:3.4rem}
+.brand{font-weight:800;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.brand:hover{background:none}
+.bar nav{display:flex;gap:1.4rem;overflow-x:auto;scrollbar-width:none}
+.bar nav a{font-size:.9rem;text-decoration:none;white-space:nowrap;padding:.1rem .15rem}
+
+.hero{background:var(--hero);border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:5.5rem;padding-bottom:5rem}
+.role{font-weight:700;font-size:1rem}
+.role::before{content:"";display:inline-block;width:.55rem;height:.55rem;background:var(--red);margin-right:.6rem;vertical-align:.05em}
+.hero h1{font-size:clamp(3.8rem,13vw,10rem);font-weight:900;letter-spacing:-.05em;line-height:.95;margin:1rem 0 2rem}
+.slogan{font-size:clamp(1.5rem,3.6vw,2.4rem);font-weight:800;letter-spacing:-.035em;line-height:1.3;word-break:keep-all}
+.en{font-size:1rem;margin-top:.2rem}
+.lead{max-width:33rem;margin-top:1.6rem;word-break:keep-all}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1.8rem;font-size:.95rem}
+.links a:hover,.links .cp:hover{background:var(--cyan);color:var(--on)}
+.cp{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--cyan);text-decoration-thickness:.22em;text-underline-offset:.12em}
+.cp:hover{background:var(--cyan);color:var(--on)}
+
+.sec{border-bottom:1px solid var(--line)}
+.sec .wrap{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:2rem;padding-top:3.5rem;padding-bottom:4rem}
+.head{position:sticky;top:5rem;align-self:start}
+.sec h2{font-size:1.7rem;font-weight:900;letter-spacing:-.04em;line-height:1.25}
+.sub{color:var(--muted);font-size:.9rem;margin-top:.15rem}
+.meta{margin-bottom:1.4rem;word-break:keep-all}
+.prose{max-width:41rem;word-break:keep-all}
+.prose p+p{margin-top:1rem}
+.body h3{font-size:1.05rem;font-weight:800;margin:2.4rem 0 .6rem}
+.cap,.note{max-width:41rem;font-size:.9rem;color:var(--muted);word-break:keep-all}
+.note{margin-top:1.2rem}
+.cap{margin-top:.8rem}
+.rule{max-width:41rem;margin-top:1.6rem;padding:.9rem 1.1rem;background:var(--panel);border:1px solid var(--line);word-break:keep-all}
+.rule b{margin-right:.5rem}
+code.i{color:var(--ink);font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em;background:var(--panel);padding:.1em .4em;border:1px solid var(--line)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:2rem 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats>div{padding:1.1rem 1.2rem;border-left:1px solid var(--line)}
+.stats>div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font-weight:900;font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:-.04em;line-height:1.15}
+.stats span{font-size:.85rem;color:var(--muted)}
+.stats.hl>div:nth-child(2){background:var(--cyan);color:var(--on)}
+.stats.hl>div:nth-child(2) span{color:var(--on)}
+
+.cm{max-width:41rem;width:100%;border-collapse:collapse;margin-top:1.6rem;font-size:.92rem}
+.cm th,.cm td{padding:.6rem .8rem;border:1px solid var(--line);text-align:right}
+.cm th:first-child{text-align:left}
+.cm thead th{background:var(--panel);font-weight:700}
+.cm tbody th{font-weight:700}
+.cm caption{caption-side:bottom;text-align:left;padding-top:.6rem;font-size:.85rem;color:var(--muted)}
+
+dl.kv{display:grid;grid-template-columns:10rem 1fr;max-width:46rem;border-top:1px solid var(--line)}
+dl.kv dt,dl.kv dd{padding:.85rem 0;border-bottom:1px solid var(--line)}
+dl.kv dt{font-weight:800;padding-right:1rem}
+dl.kv dd{word-break:keep-all}
+dl.kv.top{margin-top:1.6rem}
+dl.kv.who{grid-template-columns:15rem 1fr;max-width:52rem;margin-top:2.6rem}
+ul.list{max-width:41rem;padding-left:1.2rem;word-break:keep-all}
+ul.list li{padding:.25rem 0 .25rem .3rem}
+ul.list li::marker{color:var(--red)}
+
+footer{background:#081211;color:var(--muted);border-top:1px solid var(--line);padding:2.2rem 0 3rem;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem}
+footer .en{color:var(--cyan);margin:0}
+
+@media (max-width:820px){
+  .hero .wrap{padding-top:3.5rem;padding-bottom:3.5rem}
+      .sec .wrap{grid-template-columns:1fr;gap:1.2rem;padding-top:2.6rem;padding-bottom:3rem}
+  .head{position:static}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats>div:nth-child(odd){border-left:0;padding-left:0}
+  .stats>div:nth-child(n+3){border-top:1px solid var(--line)}
+  dl.kv,dl.kv.who{grid-template-columns:1fr}
+  dl.kv dt{border-bottom:0;padding-bottom:0}
+  dl.kv dd{padding-top:.15rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Usual24</a>
+    <nav aria-label="바로가기">
+      <a href="#secubot">시큐봇</a>
+      <a href="#host">호스팅</a>
+      <a href="#api">API</a>
+      <a href="#tsunami">Tsunami</a>
+      <a href="#about">철학</a>
+      <a href="#stack">스택</a>
+      <a href="#contact">연락</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <p class="role">AI·백엔드 개발자</p>
+        <h1>Usual24</h1>
+        <p class="slogan">기술을 보통의 것으로.</p>
+        <p class="en">Make Technology Usual.</p>
+        <p class="lead">한국어 유해 표현을 가려내는 모델을 직접 만들고, 그 모델로 Discord 보안 봇을 돌리고, 봇을 올릴 호스팅까지 운영합니다. 봇, 호스팅, API는 무료로 쓸 수 있고, 모델의 약점은 숫자로 공개합니다.</p>
+        <div class="links">
+          <a href="https://github.com/Usual24" rel="noopener">github.com/Usual24</a>
+          <button class="cp" type="button" data-copy="usual24_" aria-live="polite">Discord usual24_</button>
+          <a href="mailto:contact@usual24.link">contact@usual24.link</a>
+        </div>
+        <dl class="kv who">
+          <dt>Discord 서버 운영자</dt><dd>유해 표현, 도배, 외부 링크, NSFW 이미지, 대량 입장을 시큐봇이 감지합니다. 모든 기능이 무료입니다. <a href="#secubot">시큐봇</a></dd>
+          <dt>봇 개발자</dt><dd>소스를 올리면 실행, 콘솔 로그, 사용량 확인까지 화면 하나에서 됩니다. 무료 플랜이 있습니다. <a href="#host">봇 호스팅</a></dd>
+          <dt>한국어 필터가 필요한 개발자</dt><dd>Tsunami V1을 MIT 라이선스로 받아 쓸 수 있고, Recall 0.762라는 한계까지 공개합니다. <a href="#tsunami">Tsunami V1</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="secubot">
+    <div class="wrap">
+      <div class="head"><h2>시큐봇</h2><p class="sub">SicuBot</p></div>
+      <div class="body">
+        <p class="meta">운영 중. 모든 기능이 무료이고, 후원자에게는 공식 Discord 서버의 후원자 역할만 드립니다. <a href="https://sicuwave.link" rel="noopener">sicuwave.link</a></p>
+        <!-- TODO: 운영 규모(서버 수·검사 메시지 수·운영 기간)와 본인 역할, 대시보드 스크린샷·구조도·저장소 링크를 이 섹션에 추가 -->
+        <div class="prose">
+          <p>메시지가 올라오면 한국어 유해 표현, 도배·스팸, 초대 링크와 외부 URL을 검사하고, 이미지는 NSFW 여부를 분류합니다. 서버 쪽에서는 대량 입장이나 채널·역할 삭제처럼 짧은 시간에 몰리는 위험한 변경을 감지합니다.</p>
+          <p>걸린 것은 서버마다 정한 방식으로 처리하고, 관리 활동은 감사 로그에 남깁니다. 서버 구조는 백업해 두었다가 필요할 때 복구합니다. 텍스트 분류는 서버별로 모델 프로필을 고를 수 있고, 이미지는 별도 모델이 맡습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="host">
+    <div class="wrap">
+      <div class="head"><h2>봇 호스팅</h2><p class="sub">SicuWave Host</p></div>
+      <div class="body">
+        <p class="meta">무료 플랜. <a href="https://sicuwave.link" rel="noopener">sicuwave.link</a></p>
+        <div class="prose">
+          <p>봇을 올리고 돌리는 데 필요한 일을 호스팅 화면 하나에서 하도록 만들었습니다. 소스는 공개 GitHub 저장소에서 가져오거나 대시보드에서 직접 편집·업로드하고, 실행은 시작·정지·재시작과 콘솔 로그로 관리합니다. CPU·메모리·디스크 사용량과 보안 검사 결과도 같은 화면에서 봅니다.</p>
+        </div>
+        <div class="stats">
+          <div><b>0원</b><span>무료 플랜</span></div>
+          <div><b>7일</b><span>기간, 연장 가능</span></div>
+          <div><b>0.3코어</b><span>CPU</span></div>
+          <div><b>256MB</b><span>RAM</span></div>
+        </div>
+        <p class="rule"><b>삭제 규칙</b> 만료 10시간 전부터 7일씩 연장할 수 있고, 연장하지 않으면 24시간 동결된 뒤 봇 데이터와 토큰이 삭제됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="api">
+    <div class="wrap">
+      <div class="head"><h2>SicuWave API</h2></div>
+      <div class="body">
+        <p class="meta">무료. Python SDK와 OpenAPI 문서를 지원합니다. <a href="https://sicuwave.link" rel="noopener">sicuwave.link</a></p>
+        <div class="prose">
+          <p>두 갈래로 나눴습니다. 호스팅 API는 봇 상태와 파일을 확인하고 실행·정지·재시작을 요청하는 쪽이고, <code class="i">/v1</code> 아래에서 키 하나당 60초에 30회까지 받습니다. 키는 <code class="i">Authorization: Bearer</code> 헤더에 넣습니다.</p>
+          <p>AI API는 텍스트와 이미지를 분석하는 쪽입니다. 텍스트는 Wave(경량), Tsunami(기본), Tornado(상세) 중에서, 이미지는 WD14와 Marqo NSFW 중에서 모델을 고릅니다. 호스팅 API와는 키가 따로이고, 분당 요청 한도는 계정 단위로 공유합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="tsunami">
+    <div class="wrap">
+      <div class="head"><h2>Tsunami V1</h2><p class="sub">한국어 유해 문장 분류</p></div>
+      <div class="body">
+        <p class="meta">약 0.3B 파라미터, MIT 라이선스. <a href="https://huggingface.co/SicuWave/Tsunami_V1" rel="noopener">huggingface.co/SicuWave/Tsunami_V1</a></p>
+        <div class="prose">
+          <p>XLM-RoBERTa를 파인튜닝해서, 한국어 문장이 유해인지 정상인지 가르는 이진 분류 모델을 만들었습니다. 유해 확률이 0.75 이상이면 유해로 보는 임계값을 권장합니다.</p>
+          <p>평가는 Korean UnSmile 검증 세트에서 무작위로 뽑은 500개(유해 366, 정상 134)로 직접 했습니다. CPU(FP32, 배치 64)에서는 초당 약 18.6~19.7문장을 처리했습니다. Precision은 높게 나왔지만 Recall은 0.762에 그쳤고, 정상 문장 일부를 유해로 잘못 거르는 경우도 있었습니다. 또 평가 세트의 73%가 유해 문장이라, 전부 유해로 찍어도 Accuracy가 0.732입니다. 그래서 Accuracy 하나로 판단하지 말고 아래 혼동행렬을 같이 봐 주세요. 이 한계를 모델 카드에 그대로 적어 공개했습니다.</p>
+        </div>
+        <div class="stats hl">
+          <div><b>0.918</b><span>Precision</span></div>
+          <div><b>0.762</b><span>Recall</span></div>
+          <div><b>0.833</b><span>F1</span></div>
+          <div><b>0.776</b><span>Accuracy</span></div>
+        </div>
+        <table class="cm">
+          <caption>Precision·Recall·표본 수(유해 366, 정상 134)에서 역산한 근사 값입니다.</caption>
+          <thead><tr><th></th><th>유해로 예측</th><th>정상으로 예측</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">실제 유해</th><td>약 279</td><td>약 87</td></tr>
+            <tr><th scope="row">실제 정상</th><td>약 25</td><td>약 109</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Hugging Face에서 바로 불러와 쓸 수 있고, 문장을 넣으면 유해 확률이 나옵니다.</p>
+        <h3>한계</h3>
+        <ul class="list">
+          <li>Recall이 0.762라 유해 문장의 약 24%를 놓칠 수 있습니다. 단독 필터로 쓰기엔 부족합니다.</li>
+          <li>다른 도메인, 은어, 신조어, 변형 욕설에서는 성능이 떨어질 수 있습니다.</li>
+          <li>문장 하나만 보기 때문에 풍자, 인용, 반어를 잘못 분류할 수 있습니다.</li>
+          <li>이진 분류라 혐오 유형은 구분하지 않습니다.</li>
+          <li>평가 세트가 유해 73%로 치우쳐 있어 Accuracy 0.776은 전부 유해로 찍었을 때(0.732)보다 조금 높은 수준입니다. 정상 문장 중 약 19%도 유해로 분류했습니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="head"><h2>철학</h2></div>
+      <div class="body">
+        <div class="prose">
+          <p>기술은 특별한 사람의 전유물이 아니라 누구나 쓰는 일상이어야 합니다. Usual에는 모두의 것, 보통의 것, 대중적인 것이라는 뜻을 담았습니다.</p>
+        </div>
+        <dl class="kv top">
+          <dt>개방성</dt><dd>Tsunami V1을 MIT 라이선스로 공개하고, 한계까지 모델 카드에 적었습니다.</dd>
+          <dt>접근성</dt><dd>시큐봇, 호스팅, API는 무료이고, 0.3B 크기 모델이라 CPU에서도 돌아갑니다.</dd>
+          <dt>사용 장벽</dt><dd>호스팅 화면 하나에서 봇 배포부터 로그 확인까지 하고, OpenAPI 문서와 Python SDK를 제공합니다.</dd>
+          <dt>정보 공개</dt><dd>한도, 만료, 삭제 규칙과 모델의 약점을 문서에 그대로 적습니다.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="stack">
+    <div class="wrap">
+      <div class="head"><h2>스택</h2></div>
+      <div class="body">
+        <dl class="kv">
+          <dt>언어</dt><dd>Python</dd>
+          <dt>AI</dt><dd>PyTorch, Transformers, XLM-RoBERTa</dd>
+          <dt>백엔드</dt><dd>FastAPI, REST API, OpenAPI</dd>
+          <dt>시스템</dt><dd>Linux, 서버 운영</dd>
+          <dt>서비스</dt><dd>Discord 봇, 웹 애플리케이션</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="head"><h2>연락</h2></div>
+      <div class="body">
+        <dl class="kv">
+          <dt>이메일</dt><dd><a href="mailto:contact@usual24.link">contact@usual24.link</a></dd>
+          <dt>GitHub</dt><dd><a href="https://github.com/Usual24" rel="noopener">github.com/Usual24</a></dd>
+          <dt>Discord</dt><dd><button class="cp" type="button" data-copy="usual24_" aria-live="polite">usual24_</button></dd>
+          <dt>Hugging Face</dt><dd><a href="https://huggingface.co/SicuWave" rel="noopener">huggingface.co/SicuWave</a></dd>
+          <dt>시큐웨이브</dt><dd><a href="https://sicuwave.link" rel="noopener">sicuwave.link</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="en">Make Technology Usual.</span>
+    <span>© 2026 Usual24</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    var label=btn.textContent;
+    var timer;
+    btn.addEventListener("click",function(){
+      var show=function(text){
+        btn.textContent=text;
+        clearTimeout(timer);
+        timer=setTimeout(function(){btn.textContent=label},1800);
+      };
+      var value=btn.getAttribute("data-copy");
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(value).then(function(){show("복사했습니다")},function(){show(value)});
+      }else{
+        show(value);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
