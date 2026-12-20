@@ -14,6 +14,35 @@
 <meta property="og:title" content="Usual24, AI·백엔드 개발자">
 <meta property="og:description" content="Discord 보안 봇 시큐봇, 봇 호스팅, SicuWave API, 한국어 유해 문장 분류 모델 Tsunami V1을 만드는 Usual24의 포트폴리오.">
 <meta name="twitter:card" content="summary">
+<!-- Discord 명함 임베드 (컴포넌트 임베드). JSON은 3,000바이트 이하여야 하고, 넘으면 위의 og 태그 카드로 대체됩니다. -->
+<script id="discord:component-embed" type="application/json">
+{
+  "component": {
+    "type": 17,
+    "accent_color": 7593686,
+    "components": [
+      {
+        "type": 9,
+        "components": [
+          { "type": 10, "content": "# Usual24\n**AI·백엔드 개발자**\n기술을 보통의 것으로.\n*Make Technology Usual.*" }
+        ],
+        "accessory": { "type": 2, "style": 5, "label": "GitHub", "url": "https://github.com/Usual24" }
+      },
+      { "type": 14 },
+      { "type": 10, "content": "**시큐봇** Discord 보안 봇\n**봇 호스팅** 무료 플랜\n**SicuWave API** 무료\n**Tsunami V1** 한국어 유해 문장 분류 모델 (MIT)" },
+      { "type": 14 },
+      { "type": 10, "content": "Discord `usual24_` · contact@usual24.link" },
+      {
+        "type": 1,
+        "components": [
+          { "type": 2, "style": 5, "label": "시큐웨이브", "url": "https://sicuwave.link" },
+          { "type": 2, "style": 5, "label": "Hugging Face", "url": "https://huggingface.co/SicuWave" }
+        ]
+      }
+    ]
+  }
+}
+</script>
 <style>
 :root{--cyan:#73ded6;--on:#06100f;--paper:#0d1716;--hero:#132321;--panel:#142523;--ink:#e7f2f0;--line:#334643;--muted:#9bb0ac;--red:#f0434d;--sans:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
